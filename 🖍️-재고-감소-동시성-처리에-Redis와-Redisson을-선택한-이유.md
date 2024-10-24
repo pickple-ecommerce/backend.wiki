@@ -4,8 +4,6 @@
 
 - 동시에 100개의 요청이 들어올 때 테스트 코드 → ❌ 실패
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/baba6f48-5d72-4218-8be5-986e7c5fad2e/image.png)
-    
     ```java
         @Test
         @DisplayName("동시에 100개의 요청에서 재고 감소 테스트")
