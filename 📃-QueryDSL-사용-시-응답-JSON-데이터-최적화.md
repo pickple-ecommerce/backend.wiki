@@ -2,8 +2,6 @@
 
 spring 3.3.4, QueryDSL로 상품 검색 API를 만들다가 처음 보는 **WARN** 로그를 발견했습니다.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/ac75716d-84e5-4f62-9489-b5a6dff6c535/image.png)
-
 ```java
 2024-10-06T20:38:53.327+09:00  WARN 36852 --- [user-service] [io-19093-exec-1] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
 	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
